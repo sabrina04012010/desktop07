@@ -1,0 +1,36 @@
+Festival Manager
+Descrierea proiectului
+
+Festival Manager este o aplicație destinată organizării și administrării unui festival muzical. Aceasta facilitează gestionarea artiștilor, programarea concertelor pe scene și administrarea biletelor.
+
+Autor
+Nume și prenume: Gordilă Sabrina
+Clasa: PT 215
+Varianta: 11
+Scopul aplicației
+
+Scopul aplicației este de a simplifica organizarea unui festival muzical și de a permite administrarea eficientă a informațiilor despre artiști, scene și bilete.
+
+Funcționalități principale
+Gestionarea artiștilor.
+Adăugarea și modificarea informațiilor despre artiști.
+Programarea artiștilor pe scene.
+Gestionarea scenelor festivalului.
+Administrarea biletelor.
+Organizarea informațiilor despre festival.
+Structura proiectului
+README.md – prezentarea proiectului.
+docs/ – documentația proiectului.
+src/ – fișierele sursă ale aplicației.
+tests/ – fișierele pentru testare.
+Tehnologii utilizate
+
+Tehnologiile vor fi completate în funcție de implementarea aplicației.
+
+Prototip Figma
+
+Link: Se completează dacă există un prototip.
+
+Întreținere
+
+Proiectul este realizat și întreținut de Gordilă Sabrina.
